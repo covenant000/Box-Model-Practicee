@@ -1,0 +1,37 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: 100px;
+}
+
+.card-container{
+    border: 2px solid black;
+    width: fit-content;
+    height: fit-content;
+    text-align: center;
+}
+
+.tittle{
+    font-size: 18px;
+}
+img{
+    width: fit-content;
+    height: fit-content;
+}
+
+.name{
+    font-size: 17px;
+}
+
+.company{
+    font-size: 18px;
+    color: rgb(22, 233, 22);
+}
+
+button{
+    margin-top: 10px;
+    width: auto;
+    padding-top: 100px 0px;
+    color: white;
+    background-color: black;
+    border: none;
+}
